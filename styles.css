@@ -1,0 +1,29 @@
+.navbar {
+    background-color: #000;
+}
+
+img.slide{
+    height: 900px;
+}
+.detail{
+    text-decoration: underline;
+}
+.navbar-brand{
+    letter-spacing: 2px;
+    font-weight: 600;
+    font-size: 1.6rem;
+
+}
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.tns{
+    background-color: #000;
+}
+
